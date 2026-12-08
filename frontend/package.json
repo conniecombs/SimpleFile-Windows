@@ -42,7 +42,7 @@
     "vite": "^8.4.1"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.5",
+    "@tauri-apps/api": "^2.13.0",
     "highlight.js": "^11.12.0",
     "marked": "^18.3.0",
     "sanitize-html": "^2.18.2"
